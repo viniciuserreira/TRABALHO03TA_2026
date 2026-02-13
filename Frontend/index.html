@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard | Catálogo de Produtos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="layout">
+
+  <aside class="sidebar">
+    <h2>📦 Catálogo</h2>
+    <nav>
+      <a href="index.html" class="active">Dashboard</a>
+      <a href="cadastro.html">Cadastrar</a>
+      <a href="produtos.html">Produtos</a>
+    </nav>
+  </aside>
+
+  <main class="content">
+
+    <header class="topbar">
+      <h1>Dashboard</h1>
+      <a class="btn primary" href="cadastro.html">+ Novo produto</a>
+    </header>
+
+    <section class="stats">
+      <div class="stat-card">
+        <h3>Total de produtos</h3>
+        <p id="total-produtos">0</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Categorias</h3>
+        <p id="total-categorias">0</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Valor médio</h3>
+        <p id="media-preco">R$ 0,00</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Últimos produtos</h2>
+      <div class="cards" id="ultimos-produtos"></div>
+    </section>
+
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

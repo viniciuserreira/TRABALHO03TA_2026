@@ -1,0 +1,10 @@
+# Node
+node_modules/
+npm-debug.log*
+.env
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
